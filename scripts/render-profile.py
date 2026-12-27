@@ -56,7 +56,7 @@ def header():
         # Discrete opacity frames, no browser JS.
         values=";".join("1" if v==i else "0" for v in [0,1,2,0])
         r.append(f'<text x="37" y="196" fill="#ff9a44" font-size="20" font-family="monospace" opacity="{1 if i==0 else 0}">{escape(t)}<animate attributeName="opacity" values="{values}" keyTimes="0;0.333333;0.666667;1" calcMode="discrete" dur="9s" repeatCount="indefinite"/></text>')
-    art=model(PLINTH,710,225,44)+ '<ellipse cx="710" cy="221" rx="68" ry="18" fill="#100e0a" opacity=".55"/><g>'+model(DUCK,710,225,44)+'<animateTransform attributeName="transform" type="translate" values="0 0;0 -5;0 0" dur="3s" repeatCount="indefinite"/></g>'
+    art=model(PLINTH,710,207,44)+ '<ellipse cx="710" cy="203" rx="68" ry="18" fill="#100e0a" opacity=".55"/><g>'+model(DUCK,710,207,44)+'<animateTransform attributeName="transform" type="translate" values="0 0;0 -5;0 0" dur="3s" repeatCount="indefinite"/></g>'
     cubes=''
     for i,(x,y) in enumerate([(550,85),(850,80),(570,209),(864,188)]):
         cubes+=f'<g>{model([(0,0,0,1,1,1,"#ff9a44")],x,y,8)}<animateTransform attributeName="transform" type="translate" values="0 0;0 {-9+i};0 0" dur="{3+i*.45}s" repeatCount="indefinite"/></g>'
