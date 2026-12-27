@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="110" viewBox="0 0 920 110" role="img">
+<title>Contribution calendar awaiting first GitHub Actions refresh</title>
+<rect width="920" height="110" rx="10" fill="#11161d" stroke="#30363d"/>
+<text x="460" y="47" text-anchor="middle" fill="#ffa04e" font-family="Arial,sans-serif" font-size="18">Contribution world</text>
+<text x="460" y="73" text-anchor="middle" fill="#a5adb8" font-family="Arial,sans-serif" font-size="14">Awaiting the first refresh of the public GitHub calendar.</text>
+</svg>
